@@ -1,0 +1,1 @@
+{"name":"slotswitch","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"start":"node --env-file-if-exists=.env server.mjs","build":"node build.mjs","test":"node --test"},"dependencies":{"werift":"^0.29.3","ws":"^8.23.1"}}

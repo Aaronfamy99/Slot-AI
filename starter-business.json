@@ -1,0 +1,93 @@
+{
+  "name": "SlotSwitch Starter",
+  "timeZone": "Asia/Kolkata",
+  "services": [
+    {
+      "id": "haircut",
+      "name": "Haircut",
+      "durationMinutes": 30
+    },
+    {
+      "id": "consultation",
+      "name": "Consultation",
+      "durationMinutes": 15
+    },
+    {
+      "id": "meeting",
+      "name": "Meeting",
+      "durationMinutes": 30
+    },
+    {
+      "id": "interview",
+      "name": "Interview",
+      "durationMinutes": 45
+    },
+    {
+      "id": "workout",
+      "name": "Workout",
+      "durationMinutes": 60
+    },
+    {
+      "id": "class",
+      "name": "Class",
+      "durationMinutes": 60
+    },
+    {
+      "id": "reminder",
+      "name": "Reminder",
+      "durationMinutes": 15
+    },
+    {
+      "id": "personal",
+      "name": "Personal",
+      "durationMinutes": 30
+    }
+  ],
+  "hours": {
+    "mon": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ],
+    "tue": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ],
+    "wed": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ],
+    "thu": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ],
+    "fri": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ],
+    "sat": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ],
+    "sun": [
+      [
+        "08:00",
+        "21:00"
+      ]
+    ]
+  },
+  "staff": [],
+  "faqs": {},
+  "slotMinutes": 15
+}

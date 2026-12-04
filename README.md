@@ -59,7 +59,7 @@ Choose a provider next to **Start voice call**, then start the call and allow mi
 | --- | --- | --- |
 | **Gemini** | Gemini Flash by default. Requires server-side `GEMINI_API_KEY` for model requests. | Deepgram streams the transcript using `DEEPGRAM_API_KEY`. The browser reads the answer aloud. |
 | **DeepSeek V4.1 Flash** | FreeModel serves DeepSeek by default. Requires server-side `FREEMODEL_API_KEY` for model requests. | Uses the same Deepgram transcription and browser playback as Gemini. |
-| **Local** | Ollama with `qwen3:1.7b` by default. | whisper.cpp transcribes speech and Piper produces spoken replies. Local typing needs Ollama alone. |
+| **Local** | Ollama with `qwen3:1.7b` by default. | whisper.cpp transcribes speech and Piper produces spoken replies. Local typing needs Ollama alone.
 
 Gemini is selected on the first visit. The browser remembers your choice. Common requests such as “next available appointment,” exact booking commands, confirmations, cancellations, and configured hours are handled by the backend without text-model calls. If a request needs model interpretation, the backend can make one model request and validates the result before using it. Cloud voice still uses Deepgram for transcription. Browser playback and replay use no text-model request. Local voice records when it detects speech and sends the recording after roughly 800 ms of silence or at the 12-second limit.
 
